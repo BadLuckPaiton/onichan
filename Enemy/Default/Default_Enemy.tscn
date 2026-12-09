@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bgkakhkih4vpm"]
+
+[ext_resource type="Texture2D" uid="uid://dn76f5esnv1h8" path="res://icon.svg" id="1_0j662"]
+
+[node name="DefaultEnemy" type="Node2D" unique_id=557032193]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=512694093]
+texture = ExtResource("1_0j662")
