@@ -1,0 +1,204 @@
+[gd_scene format=3 uid="uid://br0n1gpbak0s0"]
+
+[ext_resource type="Script" uid="uid://c2ypo28d4aa3q" path="res://tools/combat_ui.gd" id="1_vg5ik"]
+[ext_resource type="PackedScene" uid="uid://bgkakhkih4vpm" path="res://Enemy/Default/Default_Enemy.tscn" id="2_7eh8m"]
+
+[node name="Node2D" type="CanvasLayer" unique_id=1252665178]
+script = ExtResource("1_vg5ik")
+
+[node name="General Overview" type="Node2D" parent="." unique_id=1131007057]
+position = Vector2(750, 473)
+
+[node name="Character_1_Info" type="Node2D" parent="General Overview" unique_id=216176977]
+
+[node name="character1" type="Label" parent="General Overview/Character_1_Info" unique_id=2039785226]
+offset_right = 105.0
+offset_bottom = 23.0
+text = "Placeholder 1"
+
+[node name="health" type="Label" parent="General Overview/Character_1_Info" unique_id=359910561]
+offset_left = 134.0
+offset_top = 3.0
+offset_right = 174.0
+offset_bottom = 26.0
+text = "100/100"
+
+[node name="mana" type="Label" parent="General Overview/Character_1_Info" unique_id=795868531]
+offset_left = 220.0
+offset_top = 1.0
+offset_right = 282.0
+offset_bottom = 24.0
+text = "100/100"
+
+[node name="Character_1_Info2" type="Node2D" parent="General Overview" unique_id=1676860032]
+position = Vector2(1, 31)
+
+[node name="character1" type="Label" parent="General Overview/Character_1_Info2" unique_id=2117374068]
+offset_right = 105.0
+offset_bottom = 23.0
+text = "Placeholder 1"
+
+[node name="health" type="Label" parent="General Overview/Character_1_Info2" unique_id=153451054]
+offset_left = 134.0
+offset_top = 3.0
+offset_right = 174.0
+offset_bottom = 26.0
+text = "100/100"
+
+[node name="mana" type="Label" parent="General Overview/Character_1_Info2" unique_id=1321019488]
+offset_left = 220.0
+offset_top = 1.0
+offset_right = 282.0
+offset_bottom = 24.0
+text = "100/100"
+
+[node name="Character_1_Info3" type="Node2D" parent="General Overview" unique_id=808958073]
+position = Vector2(2, 62)
+
+[node name="character1" type="Label" parent="General Overview/Character_1_Info3" unique_id=1268470799]
+offset_right = 105.0
+offset_bottom = 23.0
+text = "Placeholder 1"
+
+[node name="health" type="Label" parent="General Overview/Character_1_Info3" unique_id=1902988951]
+offset_left = 134.0
+offset_top = 3.0
+offset_right = 174.0
+offset_bottom = 26.0
+text = "100/100"
+
+[node name="mana" type="Label" parent="General Overview/Character_1_Info3" unique_id=1467906038]
+offset_left = 220.0
+offset_top = 1.0
+offset_right = 282.0
+offset_bottom = 24.0
+text = "100/100"
+
+[node name="Menu" type="Control" parent="." unique_id=1362661195]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1.0
+offset_right = 41.0
+offset_bottom = 40.0
+focus_mode = 3
+
+[node name="Character1" type="Node2D" parent="Menu" unique_id=344525754]
+position = Vector2(65, 486)
+
+[node name="Attack" type="Button" parent="Menu/Character1" unique_id=1066622880]
+offset_right = 58.0
+offset_bottom = 31.0
+focus_neighbor_left = NodePath("../../Character3/Attack")
+focus_neighbor_top = NodePath("../Item")
+focus_neighbor_right = NodePath("../../Character2/Attack")
+focus_neighbor_bottom = NodePath("../Magic")
+text = "Attack"
+metadata/_edit_use_anchors_ = true
+
+[node name="Magic" type="Button" parent="Menu/Character1" unique_id=899216387]
+offset_top = 28.0
+offset_right = 54.0
+offset_bottom = 59.0
+focus_neighbor_left = NodePath("../../Character3/Magic")
+focus_neighbor_top = NodePath("../Attack")
+focus_neighbor_right = NodePath("../../Character2/Magic")
+focus_neighbor_bottom = NodePath("../Item")
+text = "Magic
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Item" type="Button" parent="Menu/Character1" unique_id=1894953280]
+offset_left = 3.0
+offset_top = 60.0
+offset_right = 47.0
+offset_bottom = 91.0
+focus_neighbor_left = NodePath("../../Character3/Item")
+focus_neighbor_top = NodePath("../Magic")
+focus_neighbor_right = NodePath("../../Character2/Item")
+focus_neighbor_bottom = NodePath("../Attack")
+text = "Item
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Character2" type="Node2D" parent="Menu" unique_id=537355371]
+position = Vector2(278, 483)
+
+[node name="Attack" type="Button" parent="Menu/Character2" unique_id=309110171]
+offset_right = 58.0
+offset_bottom = 31.0
+focus_neighbor_left = NodePath(".")
+focus_neighbor_top = NodePath("../Item")
+focus_neighbor_right = NodePath("../../Character3/Attack")
+focus_neighbor_bottom = NodePath("../Magic")
+text = "Attack"
+metadata/_edit_use_anchors_ = true
+
+[node name="Magic" type="Button" parent="Menu/Character2" unique_id=2053296398]
+offset_top = 28.0
+offset_right = 54.0
+offset_bottom = 59.0
+focus_neighbor_left = NodePath("../../Character1/Magic")
+focus_neighbor_top = NodePath("../Attack")
+focus_neighbor_right = NodePath("../../Character3/Magic")
+focus_neighbor_bottom = NodePath("../Item")
+text = "Magic
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Item" type="Button" parent="Menu/Character2" unique_id=1645876794]
+offset_left = 3.0
+offset_top = 60.0
+offset_right = 47.0
+offset_bottom = 91.0
+focus_neighbor_left = NodePath("../../Character1/Item")
+focus_neighbor_top = NodePath("../Magic")
+focus_neighbor_right = NodePath("../../Character3/Item")
+focus_neighbor_bottom = NodePath("../Attack")
+text = "Item
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Character3" type="Node2D" parent="Menu" unique_id=1538860504]
+position = Vector2(509, 477)
+
+[node name="Attack" type="Button" parent="Menu/Character3" unique_id=615147215]
+offset_right = 58.0
+offset_bottom = 31.0
+focus_neighbor_left = NodePath("../../Character2/Attack")
+focus_neighbor_top = NodePath("../Item")
+focus_neighbor_right = NodePath("../../Character1/Attack")
+focus_neighbor_bottom = NodePath("../Magic")
+text = "Attack"
+metadata/_edit_use_anchors_ = true
+
+[node name="Magic" type="Button" parent="Menu/Character3" unique_id=919316415]
+offset_top = 28.0
+offset_right = 54.0
+offset_bottom = 59.0
+focus_neighbor_left = NodePath("../../Character2/Magic")
+focus_neighbor_top = NodePath("../Attack")
+focus_neighbor_right = NodePath("../../Character1/Magic")
+focus_neighbor_bottom = NodePath("../Item")
+text = "Magic
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Item" type="Button" parent="Menu/Character3" unique_id=1141010772]
+offset_left = 3.0
+offset_top = 60.0
+offset_right = 47.0
+offset_bottom = 91.0
+focus_neighbor_left = NodePath("../../Character2/Item")
+focus_neighbor_top = NodePath("../Magic")
+focus_neighbor_right = NodePath("../../Character1/Item")
+focus_neighbor_bottom = NodePath("../Attack")
+text = "Item
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="Enemy" type="Node2D" parent="." unique_id=1466007160]
+
+[node name="DefaultEnemy" parent="Enemy" unique_id=557032193 instance=ExtResource("2_7eh8m")]
+position = Vector2(549, 132)
+
+[connection signal="pressed" from="Menu/Character1/Attack" to="." method="_on_attack_pressed"]

@@ -1,8 +1,16 @@
 [gd_scene format=3 uid="uid://bgkakhkih4vpm"]
 
 [ext_resource type="Texture2D" uid="uid://dn76f5esnv1h8" path="res://icon.svg" id="1_0j662"]
+[ext_resource type="Script" uid="uid://je2cm1y56i54" path="res://Enemy/Default/default_enemy.gd" id="1_vjqio"]
 
 [node name="DefaultEnemy" type="Node2D" unique_id=557032193]
+script = ExtResource("1_vjqio")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=512694093]
+z_index = 1
+texture = ExtResource("1_0j662")
+
+[node name="highlight" type="Sprite2D" parent="." unique_id=1364443119]
+modulate = Color(0.7390627, 0, 0.16901946, 1)
+scale = Vector2(1.193, 1.2)
 texture = ExtResource("1_0j662")
