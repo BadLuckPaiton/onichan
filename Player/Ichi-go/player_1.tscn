@@ -1,20 +1,14 @@
 [gd_scene format=3 uid="uid://loekbdoqoaq6"]
 
 [ext_resource type="Texture2D" uid="uid://dn76f5esnv1h8" path="res://icon.svg" id="1_dj4u6"]
-[ext_resource type="Texture2D" uid="uid://c57tv2qdx32js" path="res://assets/arrow.png" id="2_jriap"]
+[ext_resource type="Script" uid="uid://d0vbwi4tcxgnv" path="res://scripts/commandMenu.gd" id="1_yn7qg"]
+[ext_resource type="PackedScene" uid="uid://dhmh6bwfjietx" path="res://Player/player-menu.tscn" id="3_yn7qg"]
 
-[node name="Player_1" type="Node2D" unique_id=1375023939]
+[node name="Player_1" type="Node2D" unique_id=1375023939 groups=["Character"]]
+script = ExtResource("1_yn7qg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1932407398]
 z_index = 1
 texture = ExtResource("1_dj4u6")
 
-[node name="CharacterSelected" type="Sprite2D" parent="." unique_id=24838937]
-modulate = Color(0, 0.9882353, 0, 1)
-scale = Vector2(1.1, 1.1)
-texture = ExtResource("1_dj4u6")
-
-[node name="Arrow" type="Sprite2D" parent="." unique_id=635542297]
-position = Vector2(-114.000015, -5.0000005)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("2_jriap")
+[node name="selectable" parent="." unique_id=1142523561 instance=ExtResource("3_yn7qg")]

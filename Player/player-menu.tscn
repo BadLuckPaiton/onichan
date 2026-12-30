@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://dhmh6bwfjietx"]
+
+[ext_resource type="Texture2D" uid="uid://c0n5ss8gfb3vg" path="res://assets/sword-wand.png" id="1_rtuf0"]
+[ext_resource type="StyleBox" uid="uid://boj7knbx5v8wg" path="res://button-focus.tres" id="1_ug4h6"]
+[ext_resource type="Texture2D" uid="uid://kyywh8guvcr2" path="res://assets/magic-wand.png" id="2_iicvb"]
+[ext_resource type="Texture2D" uid="uid://sl8gdj81jg8w" path="res://assets/item-wand.png" id="3_yqrmq"]
+[ext_resource type="Texture2D" uid="uid://dn76f5esnv1h8" path="res://icon.svg" id="4_yqrmq"]
+[ext_resource type="Texture2D" uid="uid://c57tv2qdx32js" path="res://assets/arrow.png" id="5_ug4h6"]
+
+[node name="selectable" type="Node2D" unique_id=1142523561]
+
+[node name="Menu" type="Node2D" parent="." unique_id=444869611]
+
+[node name="HFlowContainer" type="HBoxContainer" parent="Menu" unique_id=116326687]
+propagate_maximum_size = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -97.0
+offset_top = -139.00002
+offset_right = 5935.0
+offset_bottom = 1869.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.03, 0.03)
+
+[node name="AttackButton" type="Button" parent="Menu/HFlowContainer" unique_id=1771358661]
+layout_mode = 2
+focus_neighbor_left = NodePath("../ItemButton")
+focus_neighbor_top = NodePath("../MagicButton")
+focus_neighbor_right = NodePath("../MagicButton")
+focus_neighbor_bottom = NodePath("../ItemButton")
+focus_next = NodePath("../MagicButton")
+focus_previous = NodePath("../ItemButton")
+theme_override_styles/focus = ExtResource("1_ug4h6")
+icon = ExtResource("1_rtuf0")
+
+[node name="MagicButton" type="Button" parent="Menu/HFlowContainer" unique_id=2059671513]
+layout_mode = 2
+focus_neighbor_left = NodePath("../AttackButton")
+focus_neighbor_right = NodePath("../ItemButton")
+focus_next = NodePath("../ItemButton")
+focus_previous = NodePath("../AttackButton")
+theme_override_styles/focus = ExtResource("1_ug4h6")
+icon = ExtResource("2_iicvb")
+
+[node name="ItemButton" type="Button" parent="Menu/HFlowContainer" unique_id=445797412]
+layout_mode = 2
+focus_neighbor_left = NodePath("../MagicButton")
+focus_neighbor_right = NodePath("../AttackButton")
+focus_next = NodePath("../AttackButton")
+focus_previous = NodePath("../MagicButton")
+theme_override_styles/focus = ExtResource("1_ug4h6")
+button_mask = 0
+icon = ExtResource("3_yqrmq")
+
+[node name="CharacterSelected" type="Sprite2D" parent="." unique_id=336112058]
+modulate = Color(0, 0.9882353, 0, 1)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("4_yqrmq")
+
+[node name="Arrow" type="Sprite2D" parent="." unique_id=1713157981]
+position = Vector2(-114.000015, -5.0000005)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("5_ug4h6")

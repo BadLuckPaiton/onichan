@@ -7,6 +7,7 @@
 script = ExtResource("1_vg5ik")
 
 [node name="General Overview" type="Node2D" parent="." unique_id=1131007057]
+visible = false
 position = Vector2(750, 473)
 
 [node name="Character_1_Info" type="Node2D" parent="General Overview" unique_id=216176977]
@@ -75,6 +76,7 @@ offset_bottom = 24.0
 text = "100/100"
 
 [node name="Menu" type="Control" parent="." unique_id=1362661195]
+visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_left = 1.0
@@ -197,6 +199,7 @@ text = "Item
 metadata/_edit_use_anchors_ = true
 
 [node name="Enemy" type="Node2D" parent="." unique_id=1466007160]
+visible = false
 
 [node name="DefaultEnemy" parent="Enemy" unique_id=557032193 instance=ExtResource("2_7eh8m")]
 position = Vector2(549, 132)
