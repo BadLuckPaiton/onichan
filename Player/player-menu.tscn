@@ -9,6 +9,16 @@
 
 [node name="selectable" type="Node2D" unique_id=1142523561]
 
+[node name="CharacterSelected" type="Sprite2D" parent="." unique_id=336112058]
+modulate = Color(0, 0.9882353, 0, 1)
+scale = Vector2(1.1, 1.1)
+texture = ExtResource("4_yqrmq")
+
+[node name="Arrow" type="Sprite2D" parent="." unique_id=1713157981]
+position = Vector2(-114.000015, -5.0000005)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("5_ug4h6")
+
 [node name="Menu" type="Node2D" parent="." unique_id=444869611]
 
 [node name="HFlowContainer" type="HBoxContainer" parent="Menu" unique_id=116326687]
@@ -54,12 +64,17 @@ theme_override_styles/focus = ExtResource("1_ug4h6")
 button_mask = 0
 icon = ExtResource("3_yqrmq")
 
-[node name="CharacterSelected" type="Sprite2D" parent="." unique_id=336112058]
-modulate = Color(0, 0.9882353, 0, 1)
-scale = Vector2(1.1, 1.1)
-texture = ExtResource("4_yqrmq")
+[node name="SpellMenu" type="Node2D" parent="." unique_id=683891056]
+position = Vector2(105, -135)
 
-[node name="Arrow" type="Sprite2D" parent="." unique_id=1713157981]
-position = Vector2(-114.000015, -5.0000005)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("5_ug4h6")
+[node name="VBoxContainer" type="VBoxContainer" parent="SpellMenu" unique_id=1389783782]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Spell_1" type="Button" parent="SpellMenu/VBoxContainer" unique_id=1094289061]
+layout_mode = 2
+text = "Fire"
+
+[node name="Spell_2" type="Button" parent="SpellMenu/VBoxContainer" unique_id=732359571]
+layout_mode = 2
+text = "Lava"

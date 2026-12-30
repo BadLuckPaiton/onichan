@@ -1,10 +1,38 @@
-[gd_scene format=3 uid="uid://br0n1gpbak0s0"]
+[gd_scene format=3 uid="uid://cssmt012aea5b"]
 
-[ext_resource type="Script" uid="uid://c2ypo28d4aa3q" path="res://tools/combat_ui.gd" id="1_vg5ik"]
 [ext_resource type="PackedScene" uid="uid://bgkakhkih4vpm" path="res://Enemy/Default/Default_Enemy.tscn" id="2_7eh8m"]
 
+[sub_resource type="GDScript" id="GDScript_vg5ik"]
+script/source = "extends CanvasLayer
+
+enum BattleState { PLAYER_MENU, SELECTING_ENEMY, EXECUTING_ACTION, ENEMY_TURN }
+var current_state = BattleState.PLAYER_MENU
+var selected_action: String = \"\"
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	$Menu/Character1/Attack.grab_focus();
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+
+
+func _on_attack_pressed() -> void:
+	selected_action = \"attack\"
+	$ActionMenu.hide()
+	current_state = BattleState.SELECTING_ENEMY
+
+
+func _on_default_enemy_selected_enemy() -> void:
+	pass # Replace with function body.
+"
+
 [node name="Node2D" type="CanvasLayer" unique_id=1252665178]
-script = ExtResource("1_vg5ik")
+script = SubResource("GDScript_vg5ik")
 
 [node name="General Overview" type="Node2D" parent="." unique_id=1131007057]
 visible = false
